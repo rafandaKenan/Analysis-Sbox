@@ -1,0 +1,28 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "F:\\Semester 5\\Kriptografi\\sbox-crypt-analyzer\\dist"
+publishOrigin = "ui"
+commandOrigin = "ui"
+base = "F:\\Semester 5\\Kriptografi\\sbox-crypt-analyzer"
+command = "npm run build"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
